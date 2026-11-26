@@ -103,7 +103,7 @@ class MKBLEAdvertiser {
     #endif
 
     #ifdef MK_IMPL_BTSTACK
-        SemaphoreHandle_t adv_mutex = nullptr;
+        static inline SemaphoreHandle_t adv_mutex = nullptr;
         uint8_t btstack_adv_data[32];
         int btstack_adv_data_len;
         btstack_context_callback_registration_t update_callback_registration;        
